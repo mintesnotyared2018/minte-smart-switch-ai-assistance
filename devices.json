@@ -1,0 +1,44 @@
+{
+  "devices": [
+    {
+      "id": "MINTE-F9E07BCCA4-1",
+      "device_id": "MINTE-F9E07BCCA4",
+      "channel": 1,
+      "name": "Living Room Switch",
+      "type": "switch"
+    },
+    {
+      "id": "MINTE-F9E07BCCA4-2",
+      "device_id": "MINTE-F9E07BCCA4",
+      "channel": 2,
+      "name": "Bedroom Switch",
+      "type": "switch"
+    },
+    {
+      "id": "MINTE-F9E07BCCA4-3",
+      "device_id": "MINTE-F9E07BCCA4",
+      "channel": 3,
+      "name": "Kitchen Switch",
+      "type": "switch"
+    },
+    {
+      "id": "MINTE-F9E07BCCA4-4",
+      "device_id": "MINTE-F9E07BCCA4",
+      "channel": 4,
+      "name": "Outdoor Switch",
+      "type": "switch"
+    },
+    {
+      "id": "MINTE-F9E07BCCA4-ALL",
+      "device_id": "MINTE-F9E07BCCA4",
+      "name": "All Switches",
+      "type": "group",
+      "members": [
+        "MINTE-F9E07BCCA4-1",
+        "MINTE-F9E07BCCA4-2",
+        "MINTE-F9E07BCCA4-3",
+        "MINTE-F9E07BCCA4-4"
+      ]
+    }
+  ]
+}
